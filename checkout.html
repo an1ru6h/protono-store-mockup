@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout — Protono Kenya</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;600;700&family=Baloo+2:wght@700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: { brand:'#D7261E', branddark:'#A91510', ink:'#15181D', coal:'#1E232B', paper:'#F6F5F2', accent:'#FFC907', coolgreen:'#2FB868', mpesa:'#43B02A' },
+    fontFamily: { display:['"Bebas Neue"','sans-serif'], body:['"Source Sans 3"','sans-serif'], logo:['"Baloo 2"','sans-serif'] }
+  }}
+}
+</script>
+<style>
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration:.01ms !important; animation-duration:.01ms !important; } }
+  .display-tight { letter-spacing:.02em; }
+  @keyframes pulse-ring { 0% { transform: scale(.9); opacity:.8 } 100% { transform: scale(1.6); opacity:0 } }
+  .pulse-ring { animation: pulse-ring 1.2s ease-out infinite; }
+</style>
+</head>
+<body class="font-body bg-paper text-ink antialiased">
+
+<header class="bg-white border-b border-gray-200">
+  <div class="max-w-6xl mx-auto px-4 flex items-center justify-between h-16">
+    <a href="index.html" class="flex items-center gap-2" aria-label="Protono Kenya home">
+      <svg class="w-9 h-9" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#D7261E" stroke-width="11" stroke-linejoin="miter"><path d="M50 6 L88.1 28 L67.3 60"/><path d="M88.1 28 L88.1 72 L50 70"/><path d="M88.1 72 L50 94 L32.7 60"/><path d="M50 94 L11.9 72 L32.7 40"/><path d="M11.9 72 L11.9 28 L50 30"/><path d="M11.9 28 L50 6 L67.3 40"/></g></svg>
+      <span class="font-logo font-extrabold text-2xl text-brand lowercase leading-none">protono</span>
+    </a>
+    <p class="flex items-center gap-2 text-sm font-semibold text-gray-600">
+      <svg class="w-4 h-4 text-coolgreen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+      Secure checkout
+    </p>
+  </div>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-10">
+  <nav class="text-sm text-gray-500 mb-2" aria-label="Breadcrumb"><a href="shop.html" class="hover:text-brand">Shop</a> / <span class="text-ink font-semibold">Checkout</span></nav>
+  <h1 class="font-display display-tight text-6xl mb-8">Checkout</h1>
+
+  <div class="grid lg:grid-cols-5 gap-8 items-start">
+    <!-- Left: forms -->
+    <div class="lg:col-span-3 space-y-6">
+
+      <!-- Delivery -->
+      <section class="bg-white rounded-3xl border border-gray-200 p-7">
+        <h2 class="flex items-center gap-3 font-bold text-xl mb-5"><span class="w-8 h-8 rounded-full bg-ink text-white flex items-center justify-center font-display text-lg">1</span>Delivery details</h2>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div><label for="fname" class="block text-sm font-bold mb-1.5">Full name</label><input id="fname" type="text" value="Brian Mwangi" class="w-full bg-paper border border-gray-300 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-brand/40 focus:border-brand"></div>
+          <div><label for="phone" class="block text-sm font-bold mb-1.5">Phone (M-Pesa)</label><input id="phone" type="tel" value="0722 123 456" class="w-full bg-paper border border-gray-300 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-brand/40 focus:border-brand"></div>
+          <div><label for="county" class="block text-sm font-bold mb-1.5">County</label>
+            <select id="county" class="w-full bg-paper border border-gray-300 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-brand/40 cursor-pointer">
+              <option>Nairobi</option><option>Kiambu</option><option>Mombasa</option><option>Nakuru</option><option>Kisumu</option><option>Machakos</option><option>Uasin Gishu</option><option>Other…</option>
+            </select>
+          </div>
+          <div><label for="area" class="block text-sm font-bold mb-1.5">Area / estate</label><input id="area" type="text" value="Embakasi, Pipeline" class="w-full bg-paper border border-gray-300 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-brand/40 focus:border-brand"></div>
+          <div class="sm:col-span-2"><label for="notes" class="block text-sm font-bold mb-1.5">Delivery notes <span class="font-normal text-gray-500">(optional)</span></label><input id="notes" type="text" placeholder="e.g. Call when at the gate, ask for the garage entrance" class="w-full bg-paper border border-gray-300 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-brand/40 focus:border-brand placeholder:text-gray-400"></div>
+        </div>
+        <p class="mt-4 flex items-center gap-2 text-sm text-coolgreen font-semibold bg-coolgreen/10 rounded-xl px-4 py-3">
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="13" height="11" rx="1"/><path d="M16 8h3l3 4v4h-2"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg>
+          Nairobi same-day delivery — order qualifies for FREE delivery (over KES 3,000)
+        </p>
+      </section>
+
+      <!-- Payment -->
+      <section class="bg-white rounded-3xl border border-gray-200 p-7">
+        <h2 class="flex items-center gap-3 font-bold text-xl mb-5"><span class="w-8 h-8 rounded-full bg-ink text-white flex items-center justify-center font-display text-lg">2</span>Payment method</h2>
+        <div class="space-y-3" role="radiogroup" aria-label="Payment method">
+          <label class="payopt flex items-center gap-4 border-2 border-mpesa bg-mpesa/5 rounded-2xl p-4 cursor-pointer transition-colors">
+            <input type="radio" name="pay" checked class="w-5 h-5 accent-[#43B02A] cursor-pointer">
+            <span class="w-14 h-9 rounded-lg bg-mpesa text-white font-bold text-xs flex items-center justify-center shrink-0">M-PESA</span>
+            <span><strong class="block">M-Pesa Express (STK push)</strong><span class="text-sm text-gray-600">We send a prompt to 0722 123 456 — just enter your PIN</span></span>
+          </label>
+          <label class="payopt flex items-center gap-4 border-2 border-gray-200 hover:border-gray-400 rounded-2xl p-4 cursor-pointer transition-colors">
+            <input type="radio" name="pay" class="w-5 h-5 accent-[#D7261E] cursor-pointer">
+            <span class="w-14 h-9 rounded-lg bg-ink text-white font-bold text-xs flex items-center justify-center shrink-0">CARD</span>
+            <span><strong class="block">Debit / credit card</strong><span class="text-sm text-gray-600">Visa &amp; Mastercard</span></span>
+          </label>
+          <label class="payopt flex items-center gap-4 border-2 border-gray-200 hover:border-gray-400 rounded-2xl p-4 cursor-pointer transition-colors">
+            <input type="radio" name="pay" class="w-5 h-5 accent-[#D7261E] cursor-pointer">
+            <span class="w-14 h-9 rounded-lg bg-paper border border-gray-300 text-ink font-bold text-xs flex items-center justify-center shrink-0">BANK</span>
+            <span><strong class="block">Bank transfer / Pesalink</strong><span class="text-sm text-gray-600">For trade &amp; bulk orders</span></span>
+          </label>
+        </div>
+      </section>
+    </div>
+
+    <!-- Right: order summary -->
+    <aside class="lg:col-span-2 bg-white rounded-3xl border border-gray-200 p-7 lg:sticky lg:top-6">
+      <h2 class="font-bold text-xl mb-5">Order summary</h2>
+      <ul class="space-y-4">
+        <li class="flex gap-4">
+          <div class="w-20 h-20 bg-paper rounded-xl p-2 shrink-0"><img src="img/coolant-tropical-1l-green.jpeg" alt="Tropical Coolant 1L green" class="w-full h-full object-contain"></div>
+          <div class="grow">
+            <p class="font-bold leading-tight">Tropical Long Life Coolant 1L — Green</p>
+            <p class="text-sm text-gray-600 mt-0.5">Qty 2 · KES 450 each</p>
+          </div>
+          <p class="font-display text-2xl shrink-0">KES 900</p>
+        </li>
+        <li class="flex gap-4">
+          <div class="w-20 h-20 bg-paper rounded-xl p-2 shrink-0"><img src="img/akinawa-5w30.jpeg" alt="Akinawa 5W-30 4L" class="w-full h-full object-contain"></div>
+          <div class="grow">
+            <p class="font-bold leading-tight">Akinawa 5W-30 Synthetic — 4L</p>
+            <p class="text-sm text-gray-600 mt-0.5">Qty 1</p>
+          </div>
+          <p class="font-display text-2xl shrink-0">KES 3,400</p>
+        </li>
+      </ul>
+      <div class="mt-6 flex gap-2">
+        <label for="promo" class="sr-only">Promo code</label>
+        <input id="promo" type="text" placeholder="Promo code" class="grow bg-paper border border-gray-300 rounded-xl px-4 py-2.5 text-sm outline-none focus:ring-2 focus:ring-brand/40 placeholder:text-gray-400">
+        <button class="font-bold text-sm border-2 border-ink rounded-xl px-4 hover:bg-ink hover:text-white transition-colors cursor-pointer">Apply</button>
+      </div>
+      <dl class="mt-6 space-y-2.5 text-[15px] border-t border-gray-200 pt-5">
+        <div class="flex justify-between"><dt class="text-gray-600">Subtotal</dt><dd class="font-semibold">KES 4,300</dd></div>
+        <div class="flex justify-between"><dt class="text-gray-600">Delivery — Nairobi</dt><dd class="font-semibold text-coolgreen">FREE</dd></div>
+        <div class="flex justify-between text-xl font-bold border-t border-gray-200 pt-3"><dt>Total</dt><dd class="font-display text-3xl">KES 4,300</dd></div>
+      </dl>
+      <button onclick="payNow()" class="mt-6 w-full bg-mpesa hover:bg-green-700 text-white font-bold text-lg py-4 rounded-full transition-colors cursor-pointer inline-flex items-center justify-center gap-2">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+        Pay KES 4,300 with M-Pesa
+      </button>
+      <p class="mt-3 text-xs text-gray-500 text-center">Demo checkout — no real payment is made.</p>
+    </aside>
+  </div>
+</main>
+
+<footer class="bg-ink text-gray-400 mt-10">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm">
+    <p>&copy; 2026 Protono Kenya Ltd. Design mockup — not a live store.</p>
+    <a href="index.html" class="text-accent hover:text-white transition-colors font-semibold">← Continue shopping</a>
+  </div>
+</footer>
+
+<!-- M-Pesa modal -->
+<div id="mpesaModal" class="hidden fixed inset-0 z-[70] items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="mpesaTitle">
+  <div class="absolute inset-0 bg-ink/70 backdrop-blur-sm" onclick="closeModal()"></div>
+  <div class="relative bg-white rounded-3xl max-w-md w-full p-8 text-center shadow-2xl">
+    <div id="stepWaiting">
+      <div class="relative w-20 h-20 mx-auto">
+        <span class="pulse-ring absolute inset-0 rounded-full bg-mpesa/40" aria-hidden="true"></span>
+        <span class="relative w-20 h-20 rounded-full bg-mpesa text-white flex items-center justify-center">
+          <svg class="w-9 h-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+        </span>
+      </div>
+      <h2 id="mpesaTitle" class="font-display display-tight text-3xl mt-5">Check your phone</h2>
+      <p class="text-gray-600 mt-2">M-Pesa prompt sent to <strong>0722 123 456</strong>.<br>Enter your PIN to pay <strong>KES 4,300</strong> to <strong>PROTONO KENYA LTD</strong>.</p>
+      <p class="text-sm text-gray-400 mt-4">Waiting for confirmation…</p>
+    </div>
+    <div id="stepDone" class="hidden">
+      <span class="w-20 h-20 mx-auto rounded-full bg-coolgreen text-white flex items-center justify-center">
+        <svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+      </span>
+      <h2 class="font-display display-tight text-4xl mt-5">Order confirmed!</h2>
+      <p class="text-gray-600 mt-2">Order <strong>#PR-2641</strong> · M-Pesa ref <strong>SFJ8K2MQ1X</strong><br>Rider dispatching today — we'll WhatsApp you the tracking link.</p>
+      <a href="index.html" class="mt-6 inline-block bg-ink hover:bg-brand text-white font-bold px-8 py-3.5 rounded-full transition-colors cursor-pointer">Back to store</a>
+    </div>
+  </div>
+</div>
+
+<script>
+function payNow(){
+  const m = document.getElementById('mpesaModal');
+  m.classList.remove('hidden'); m.classList.add('flex');
+  document.getElementById('stepWaiting').classList.remove('hidden');
+  document.getElementById('stepDone').classList.add('hidden');
+  setTimeout(() => {
+    document.getElementById('stepWaiting').classList.add('hidden');
+    document.getElementById('stepDone').classList.remove('hidden');
+    localStorage.setItem('protono_cart', 0);
+  }, 2800);
+}
+function closeModal(){
+  const m = document.getElementById('mpesaModal');
+  m.classList.add('hidden'); m.classList.remove('flex');
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+</script>
+</body>
+</html>

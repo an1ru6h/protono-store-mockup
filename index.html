@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protono Kenya — Coolant, Engine Oil & Brake Fluid Delivered</title>
+<meta name="description" content="Factory-direct automotive fluids for Kenyan roads. Protono coolant & brake fluid, Akinawa engine oils. Pay with M-Pesa, countrywide delivery.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;600;700&family=Baloo+2:wght@700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: {
+      brand: '#D7261E', branddark: '#A91510',
+      ink: '#15181D', coal: '#1E232B', steel: '#2A313B',
+      paper: '#F6F5F2', accent: '#FFC907',
+      coolgreen: '#2FB868', coolpink: '#E85C8E', coolblue: '#4D8FD1'
+    },
+    fontFamily: {
+      display: ['"Bebas Neue"', 'sans-serif'],
+      body: ['"Source Sans 3"', 'sans-serif'],
+      logo: ['"Baloo 2"', 'sans-serif']
+    }
+  }}
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+  .display-tight { letter-spacing: .02em; }
+  .toast { transition: transform .25s ease, opacity .25s ease; }
+</style>
+</head>
+<body class="font-body bg-paper text-ink antialiased">
+
+<!-- Announcement bar -->
+<div class="bg-ink text-white text-sm">
+  <div class="max-w-7xl mx-auto px-4 py-2 flex items-center justify-center gap-2 text-center">
+    <svg class="w-4 h-4 text-accent shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h-2v-11a1 1 0 0 1 1 -1h9v12m-4 0h6m4 0h2v-6h-8m0 -5h5l3 5"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>
+    <p>Free delivery in Nairobi on orders over <strong>KES 3,000</strong> &middot; Pay with <strong class="text-accent">M-PESA</strong> &middot; Countrywide dispatch in 24&ndash;48 hrs</p>
+  </div>
+</div>
+
+<!-- Navbar -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-200">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex items-center justify-between gap-4 h-16">
+      <a href="index.html" class="flex items-center gap-2 shrink-0" aria-label="Protono Kenya home">
+        <svg class="w-9 h-9" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#D7261E" stroke-width="11" stroke-linejoin="miter"><path d="M50 6 L88.1 28 L67.3 60"/><path d="M88.1 28 L88.1 72 L50 70"/><path d="M88.1 72 L50 94 L32.7 60"/><path d="M50 94 L11.9 72 L32.7 40"/><path d="M11.9 72 L11.9 28 L50 30"/><path d="M11.9 28 L50 6 L67.3 40"/></g></svg>
+        <span class="font-logo font-extrabold text-2xl text-brand lowercase leading-none">protono</span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-7 text-[15px] font-semibold" aria-label="Main">
+        <a href="shop.html" class="hover:text-brand transition-colors">Shop All</a>
+        <a href="shop.html?cat=coolant" class="hover:text-brand transition-colors">Coolant</a>
+        <a href="shop.html?cat=oil" class="hover:text-brand transition-colors">Engine Oil</a>
+        <a href="shop.html?cat=brake" class="hover:text-brand transition-colors">Brake Fluid</a>
+        <a href="partners.html" class="text-brand hover:text-branddark transition-colors flex items-center gap-1">
+          For Retailers
+          <span class="bg-accent text-ink text-[11px] font-bold px-1.5 py-0.5 rounded">NEW</span>
+        </a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <label class="hidden md:flex items-center gap-2 bg-paper border border-gray-200 rounded-full px-4 py-2 w-56 focus-within:ring-2 focus-within:ring-brand/40">
+          <svg class="w-4 h-4 text-gray-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="sr-only">Search products</span>
+          <input type="search" placeholder="Search coolant, 5W-30…" class="bg-transparent outline-none text-sm w-full placeholder:text-gray-400">
+        </label>
+        <a href="checkout.html" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full hover:bg-paper transition-colors cursor-pointer" aria-label="Cart">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span id="cartCount" class="absolute -top-0.5 -right-0.5 bg-brand text-white text-[11px] font-bold w-5 h-5 rounded-full flex items-center justify-center">2</span>
+        </a>
+        <a href="shop.html" class="hidden sm:inline-flex bg-brand hover:bg-branddark text-white font-bold text-sm px-5 py-2.5 rounded-full transition-colors">Shop Now</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="bg-ink text-white overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-10 items-center py-14 lg:py-20">
+    <div>
+      <p class="inline-flex items-center gap-2 bg-white/10 border border-white/15 rounded-full px-4 py-1.5 text-sm font-semibold text-accent mb-6">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 4 5v6c0 5.25 3.4 10.74 8 12 4.6-1.26 8-6.75 8-12V5l-8-3z"/></svg>
+        Manufactured &amp; quality-tested in Kenya
+      </p>
+      <h1 class="font-display display-tight text-6xl sm:text-7xl lg:text-8xl leading-[.92]">
+        Engineered for<br><span class="text-brand">Kenyan roads.</span><br>Delivered to your door.
+      </h1>
+      <p class="mt-6 text-lg text-gray-300 max-w-xl">Factory-direct coolant and brake fluid from Protono, plus genuine Akinawa engine oils — without the parts-shop guesswork. Order online, pay with M-Pesa, fitted-ready in 24–48 hours.</p>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a href="shop.html" class="bg-brand hover:bg-branddark text-white font-bold px-8 py-4 rounded-full text-lg transition-colors inline-flex items-center gap-2 cursor-pointer">
+          Shop Fluids
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </a>
+        <a href="partners.html" class="border-2 border-white/30 hover:border-accent hover:text-accent font-bold px-8 py-4 rounded-full text-lg transition-colors cursor-pointer">Sell on Protono</a>
+      </div>
+      <dl class="mt-10 grid grid-cols-3 gap-6 max-w-md text-center sm:text-left">
+        <div><dt class="font-display text-4xl text-accent">3</dt><dd class="text-sm text-gray-400">Product lines today</dd></div>
+        <div><dt class="font-display text-4xl text-accent">47</dt><dd class="text-sm text-gray-400">Counties served</dd></div>
+        <div><dt class="font-display text-4xl text-accent">24h</dt><dd class="text-sm text-gray-400">Nairobi dispatch</dd></div>
+      </dl>
+    </div>
+    <div class="relative">
+      <div class="absolute -inset-8 bg-brand/20 blur-3xl rounded-full" aria-hidden="true"></div>
+      <figure class="relative bg-white rounded-3xl p-6 shadow-2xl rotate-1">
+        <img src="img/coolant-family.jpeg" alt="Protono Tropical Long Life Coolant range — 1, 5 and 20 litre, green and pink" class="w-full h-auto rounded-2xl" width="1080" height="764">
+        <figcaption class="absolute bottom-10 left-10 bg-ink/90 text-white rounded-xl px-4 py-3">
+          <p class="font-display text-2xl leading-none text-accent">TROPICAL COOLANT</p>
+          <p class="text-sm text-gray-300">1L · 5L · 20L — from KES 450</p>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Trust strip -->
+<section class="bg-white border-b border-gray-200" aria-label="Why shop with us">
+  <div class="max-w-7xl mx-auto px-4 py-6 grid grid-cols-2 lg:grid-cols-4 gap-6 text-sm">
+    <div class="flex items-center gap-3">
+      <svg class="w-8 h-8 text-brand shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5.25 3.4 10.74 8 12 4.6-1.26 8-6.75 8-12V5l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>
+      <p><strong class="block">100% genuine</strong><span class="text-gray-600">Factory direct, sealed stock</span></p>
+    </div>
+    <div class="flex items-center gap-3">
+      <svg class="w-8 h-8 text-brand shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="13" height="11" rx="1"/><path d="M16 8h3l3 4v4h-2"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg>
+      <p><strong class="block">Countrywide delivery</strong><span class="text-gray-600">24–48 hr dispatch</span></p>
+    </div>
+    <div class="flex items-center gap-3">
+      <svg class="w-8 h-8 text-brand shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+      <p><strong class="block">Pay with M-Pesa</strong><span class="text-gray-600">STK push at checkout</span></p>
+    </div>
+    <div class="flex items-center gap-3">
+      <svg class="w-8 h-8 text-brand shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+      <p><strong class="block">Trade pricing</strong><span class="text-gray-600">Wholesale &amp; jua kali rates</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- Categories -->
+<section class="max-w-7xl mx-auto px-4 py-16">
+  <div class="flex items-end justify-between mb-8">
+    <div>
+      <p class="text-brand font-bold uppercase tracking-widest text-sm">Shop by category</p>
+      <h2 class="font-display display-tight text-5xl mt-1">Everything your engine drinks</h2>
+    </div>
+    <a href="shop.html" class="hidden sm:inline-flex items-center gap-1 font-bold text-brand hover:text-branddark transition-colors">View all <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+  </div>
+  <div class="grid md:grid-cols-3 gap-6">
+    <a href="shop.html?cat=coolant" class="group relative bg-white rounded-3xl overflow-hidden border border-gray-200 hover:border-brand hover:shadow-xl transition-all cursor-pointer">
+      <div class="aspect-[4/3] bg-white p-6"><img src="img/coolant-tropical-1l-pair.jpeg" alt="Protono Tropical Coolant 1 litre, green and pink" class="w-full h-full object-contain group-hover:opacity-90 transition-opacity" loading="lazy"></div>
+      <div class="p-6 pt-2 flex items-center justify-between">
+        <div>
+          <h3 class="font-display text-3xl display-tight">Coolant</h3>
+          <p class="text-gray-600 text-sm">Tropical Long Life &amp; 50/50 Prediluted — made by Protono</p>
+        </div>
+        <span class="w-10 h-10 rounded-full bg-coolgreen/15 text-coolgreen flex items-center justify-center group-hover:bg-coolgreen group-hover:text-white transition-colors shrink-0"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+      </div>
+      <span class="absolute top-4 left-4 bg-ink text-accent text-xs font-bold px-3 py-1.5 rounded-full">MADE IN KENYA</span>
+    </a>
+    <a href="shop.html?cat=oil" class="group relative bg-white rounded-3xl overflow-hidden border border-gray-200 hover:border-brand hover:shadow-xl transition-all cursor-pointer">
+      <div class="aspect-[4/3] bg-white p-6"><img src="img/akinawa-5w30.jpeg" alt="Akinawa 5W-30 fully synthetic motor oil, 1 and 4 litre tins" class="w-full h-full object-contain group-hover:opacity-90 transition-opacity" loading="lazy"></div>
+      <div class="p-6 pt-2 flex items-center justify-between">
+        <div>
+          <h3 class="font-display text-3xl display-tight">Engine Oil</h3>
+          <p class="text-gray-600 text-sm">Akinawa Japan — sole official distributor in Kenya</p>
+        </div>
+        <span class="w-10 h-10 rounded-full bg-accent/20 text-yellow-600 flex items-center justify-center group-hover:bg-accent group-hover:text-ink transition-colors shrink-0"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+      </div>
+      <span class="absolute top-4 left-4 bg-brand text-white text-xs font-bold px-3 py-1.5 rounded-full">SOLE DISTRIBUTOR</span>
+    </a>
+    <a href="shop.html?cat=brake" class="group relative bg-white rounded-3xl overflow-hidden border border-gray-200 hover:border-brand hover:shadow-xl transition-all cursor-pointer">
+      <div class="aspect-[4/3] bg-white p-6"><img src="img/brake-dot4-pair-cream.jpeg" alt="Protono DOT 4 brake fluid 200ml and 500ml bottles" class="w-full h-full object-contain group-hover:opacity-90 transition-opacity" loading="lazy"></div>
+      <div class="p-6 pt-2 flex items-center justify-between">
+        <div>
+          <h3 class="font-display text-3xl display-tight">Brake Fluid</h3>
+          <p class="text-gray-600 text-sm">DOT 4 heavy-duty synthetic brake &amp; clutch fluid</p>
+        </div>
+        <span class="w-10 h-10 rounded-full bg-brand/10 text-brand flex items-center justify-center group-hover:bg-brand group-hover:text-white transition-colors shrink-0"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+      </div>
+      <span class="absolute top-4 left-4 bg-ink text-accent text-xs font-bold px-3 py-1.5 rounded-full">MADE IN KENYA</span>
+    </a>
+  </div>
+</section>
+
+<!-- Bestsellers -->
+<section class="bg-white border-y border-gray-200">
+  <div class="max-w-7xl mx-auto px-4 py-16">
+    <div class="flex items-end justify-between mb-8">
+      <div>
+        <p class="text-brand font-bold uppercase tracking-widest text-sm">Bestsellers</p>
+        <h2 class="font-display display-tight text-5xl mt-1">Garage favourites</h2>
+      </div>
+      <a href="shop.html" class="hidden sm:inline-flex items-center gap-1 font-bold text-brand hover:text-branddark transition-colors">All products <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <article class="group bg-paper rounded-2xl border border-gray-200 overflow-hidden hover:shadow-lg hover:border-gray-300 transition-all flex flex-col">
+        <a href="product.html" class="block relative cursor-pointer">
+          <span class="absolute top-3 left-3 z-10 bg-coolgreen text-white text-xs font-bold px-2.5 py-1 rounded-full">BESTSELLER</span>
+          <div class="aspect-square bg-white p-5"><img src="img/coolant-tropical-1l-green.jpeg" alt="Protono Tropical Long Life Coolant 1 litre, green" class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300" loading="lazy"></div>
+        </a>
+        <div class="p-5 flex flex-col grow">
+          <p class="text-xs font-bold text-gray-500 uppercase tracking-wide">Protono · Coolant</p>
+          <h3 class="font-bold text-lg leading-snug mt-1"><a href="product.html" class="hover:text-brand transition-colors cursor-pointer">Tropical Long Life Coolant — 1L</a></h3>
+          <p class="text-sm text-gray-600 mt-1">Ready to use · Green or Pink</p>
+          <div class="mt-auto pt-4 flex items-center justify-between">
+            <p class="font-display text-3xl">KES 450</p>
+            <button onclick="addToCart('Tropical Coolant 1L')" class="bg-ink hover:bg-brand text-white text-sm font-bold px-4 py-2.5 rounded-full transition-colors cursor-pointer">Add to cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="group bg-paper rounded-2xl border border-gray-200 overflow-hidden hover:shadow-lg hover:border-gray-300 transition-all flex flex-col">
+        <a href="shop.html?cat=oil" class="block relative cursor-pointer">
+          <span class="absolute top-3 left-3 z-10 bg-brand text-white text-xs font-bold px-2.5 py-1 rounded-full">100% SYNTHETIC</span>
+          <div class="aspect-square bg-white p-5"><img src="img/akinawa-5w30.jpeg" alt="Akinawa 5W-30 fully synthetic long life motor oil 4 litre" class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300" loading="lazy"></div>
+        </a>
+        <div class="p-5 flex flex-col grow">
+          <p class="text-xs font-bold text-gray-500 uppercase tracking-wide">Akinawa · Engine oil</p>
+          <h3 class="font-bold text-lg leading-snug mt-1"><a href="shop.html?cat=oil" class="hover:text-brand transition-colors cursor-pointer">Akinawa 5W-30 Synthetic — 4L</a></h3>
+          <p class="text-sm text-gray-600 mt-1">Toyota, Nissan, Honda, Mazda &amp; more</p>
+          <div class="mt-auto pt-4 flex items-center justify-between">
+            <p class="font-display text-3xl">KES 3,400</p>
+            <button onclick="addToCart('Akinawa 5W-30 4L')" class="bg-ink hover:bg-brand text-white text-sm font-bold px-4 py-2.5 rounded-full transition-colors cursor-pointer">Add to cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="group bg-paper rounded-2xl border border-gray-200 overflow-hidden hover:shadow-lg hover:border-gray-300 transition-all flex flex-col">
+        <a href="shop.html?cat=brake" class="block relative cursor-pointer">
+          <div class="aspect-square bg-white p-5"><img src="img/brake-dot4-200-500.jpeg" alt="Protono DOT 4 brake fluid 200ml and 500ml" class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300" loading="lazy"></div>
+        </a>
+        <div class="p-5 flex flex-col grow">
+          <p class="text-xs font-bold text-gray-500 uppercase tracking-wide">Protono · Brake fluid</p>
+          <h3 class="font-bold text-lg leading-snug mt-1"><a href="shop.html?cat=brake" class="hover:text-brand transition-colors cursor-pointer">DOT 4 Brake &amp; Clutch Fluid — 500ml</a></h3>
+          <p class="text-sm text-gray-600 mt-1">Heavy-duty synthetic · High boiling point</p>
+          <div class="mt-auto pt-4 flex items-center justify-between">
+            <p class="font-display text-3xl">KES 550</p>
+            <button onclick="addToCart('DOT 4 Brake Fluid 500ml')" class="bg-ink hover:bg-brand text-white text-sm font-bold px-4 py-2.5 rounded-full transition-colors cursor-pointer">Add to cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="group bg-paper rounded-2xl border border-gray-200 overflow-hidden hover:shadow-lg hover:border-gray-300 transition-all flex flex-col">
+        <a href="shop.html?cat=oil" class="block relative cursor-pointer">
+          <span class="absolute top-3 left-3 z-10 bg-accent text-ink text-xs font-bold px-2.5 py-1 rounded-full">BODA BODA</span>
+          <div class="aspect-square bg-white p-5"><img src="img/akinawa-4t-1l.jpeg" alt="Akinawa 4T 20W-50 four-stroke motorcycle oil 1 litre" class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300" loading="lazy"></div>
+        </a>
+        <div class="p-5 flex flex-col grow">
+          <p class="text-xs font-bold text-gray-500 uppercase tracking-wide">Akinawa · Motorcycle</p>
+          <h3 class="font-bold text-lg leading-snug mt-1"><a href="shop.html?cat=oil" class="hover:text-brand transition-colors cursor-pointer">Akinawa 4T 20W-50 — 1L</a></h3>
+          <p class="text-sm text-gray-600 mt-1">Honda, Yamaha, Bajaj, TVS four-strokes</p>
+          <div class="mt-auto pt-4 flex items-center justify-between">
+            <p class="font-display text-3xl">KES 650</p>
+            <button onclick="addToCart('Akinawa 4T 1L')" class="bg-ink hover:bg-brand text-white text-sm font-bold px-4 py-2.5 rounded-full transition-colors cursor-pointer">Add to cart</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- Akinawa distributor banner -->
+<section class="max-w-7xl mx-auto px-4 py-16">
+  <div class="bg-ink rounded-3xl overflow-hidden grid lg:grid-cols-2 items-center">
+    <div class="p-10 lg:p-14 text-white">
+      <img src="img/akinawa-logo.jpeg" alt="Akinawa Japan logo" class="w-24 h-24 rounded-2xl object-cover mb-6" loading="lazy">
+      <h2 class="font-display display-tight text-5xl lg:text-6xl leading-[.95]">Sole distributor of <span class="text-brand">Akinawa Japan</span> in Kenya</h2>
+      <p class="mt-5 text-gray-300 max-w-lg">The full Akinawa range — 0W-30, 5W-30, 15W-40, ATF Matic-J, CVT-FE, 4T motorcycle oil and more — imported and warranted by Protono. If it didn't come through us, it isn't guaranteed genuine.</p>
+      <ul class="mt-6 space-y-2.5 text-sm">
+        <li class="flex items-center gap-2.5"><svg class="w-5 h-5 text-accent shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>API SN/CF &amp; ACEA approvals on synthetic grades</li>
+        <li class="flex items-center gap-2.5"><svg class="w-5 h-5 text-accent shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>Grades for Toyota, Nissan, Honda, Subaru, Mazda &amp; boda bodas</li>
+        <li class="flex items-center gap-2.5"><svg class="w-5 h-5 text-accent shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>Branded display racks available for partner shops</li>
+      </ul>
+      <a href="shop.html?cat=oil" class="mt-8 inline-flex items-center gap-2 bg-brand hover:bg-branddark text-white font-bold px-7 py-3.5 rounded-full transition-colors cursor-pointer">Browse Akinawa range <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+    </div>
+    <div class="h-full min-h-[320px] bg-white p-8 flex items-center justify-center">
+      <img src="img/akinawa-rack.jpeg" alt="Akinawa branded display rack stocked with the full oil and coolant range" class="max-h-[460px] w-auto object-contain" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- Wholesale / B2B -->
+<section class="bg-coal text-white">
+  <div class="max-w-7xl mx-auto px-4 py-16 grid lg:grid-cols-2 gap-12 items-center">
+    <figure class="relative order-2 lg:order-1">
+      <div class="bg-white rounded-3xl p-6"><img src="img/coolant-5050-20l-jerricans.jpeg" alt="Protono Anti-Freeze Coolant 50/50 in 20 litre jerricans, pink and green" class="w-full h-auto rounded-2xl" loading="lazy"></div>
+      <figcaption class="absolute -bottom-4 left-8 bg-accent text-ink font-bold px-5 py-2.5 rounded-full shadow-lg">20L trade jerricans in stock</figcaption>
+    </figure>
+    <div class="order-1 lg:order-2">
+      <p class="text-accent font-bold uppercase tracking-widest text-sm">Wholesale &amp; trade</p>
+      <h2 class="font-display display-tight text-5xl lg:text-6xl mt-2 leading-[.95]">Stock Protono in your shop or garage</h2>
+      <p class="mt-5 text-gray-300 max-w-xl">Hardware shops, spares dealers, petrol stations and garages buy at trade price with free Nairobi delivery on bulk orders. 5L and 20L formats, merchandising support, and a dedicated line for reorders.</p>
+      <div class="mt-7 grid sm:grid-cols-3 gap-4 text-center">
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-4"><p class="font-display text-3xl text-accent">20L</p><p class="text-sm text-gray-400">Trade jerricans</p></div>
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-4"><p class="font-display text-3xl text-accent">-25%</p><p class="text-sm text-gray-400">Avg. trade margin</p></div>
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-4"><p class="font-display text-3xl text-accent">48h</p><p class="text-sm text-gray-400">Restock lead time</p></div>
+      </div>
+      <a href="partners.html" class="mt-8 inline-flex items-center gap-2 bg-accent hover:bg-yellow-400 text-ink font-bold px-7 py-3.5 rounded-full transition-colors cursor-pointer">Open a trade account <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- How it works -->
+<section class="max-w-7xl mx-auto px-4 py-16">
+  <div class="text-center max-w-2xl mx-auto mb-12">
+    <p class="text-brand font-bold uppercase tracking-widest text-sm">Simple by design</p>
+    <h2 class="font-display display-tight text-5xl mt-1">From tap to tank in three steps</h2>
+  </div>
+  <ol class="grid md:grid-cols-3 gap-6">
+    <li class="bg-white rounded-3xl border border-gray-200 p-8 relative">
+      <span class="font-display text-7xl text-brand/15 absolute top-4 right-6" aria-hidden="true">1</span>
+      <svg class="w-10 h-10 text-brand mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <h3 class="font-bold text-xl">Pick your fluid</h3>
+      <p class="text-gray-600 mt-2">Search by product or vehicle. Clear specs, sizes and honest prices — no haggling, no fakes.</p>
+    </li>
+    <li class="bg-white rounded-3xl border border-gray-200 p-8 relative">
+      <span class="font-display text-7xl text-brand/15 absolute top-4 right-6" aria-hidden="true">2</span>
+      <svg class="w-10 h-10 text-brand mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+      <h3 class="font-bold text-xl">Pay with M-Pesa</h3>
+      <p class="text-gray-600 mt-2">An STK push lands on your phone at checkout. Cards and bank transfer work too.</p>
+    </li>
+    <li class="bg-white rounded-3xl border border-gray-200 p-8 relative">
+      <span class="font-display text-7xl text-brand/15 absolute top-4 right-6" aria-hidden="true">3</span>
+      <svg class="w-10 h-10 text-brand mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="13" height="11" rx="1"/><path d="M16 8h3l3 4v4h-2"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg>
+      <h3 class="font-bold text-xl">We dispatch fast</h3>
+      <p class="text-gray-600 mt-2">Same-day rider in Nairobi, 24–48 hr courier countrywide. Track it from your order page.</p>
+    </li>
+  </ol>
+</section>
+
+<!-- Marketplace teaser -->
+<section class="max-w-7xl mx-auto px-4 pb-16">
+  <div class="bg-gradient-to-br from-brand to-branddark rounded-3xl text-white p-10 lg:p-14 relative overflow-hidden">
+    <svg class="absolute -right-10 -top-10 w-72 h-72 opacity-10" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="white" stroke-width="11" stroke-linejoin="miter"><path d="M50 6 L88.1 28 L67.3 60"/><path d="M88.1 28 L88.1 72 L50 70"/><path d="M88.1 72 L50 94 L32.7 60"/><path d="M50 94 L11.9 72 L32.7 40"/><path d="M11.9 72 L11.9 28 L50 30"/><path d="M11.9 28 L50 6 L67.3 40"/></g></svg>
+    <div class="max-w-2xl relative">
+      <p class="font-bold uppercase tracking-widest text-sm text-white/80">Coming next</p>
+      <h2 class="font-display display-tight text-5xl lg:text-6xl mt-2 leading-[.95]">Kenya's hardware marketplace, built on Protono</h2>
+      <p class="mt-5 text-white/90 text-lg">This store is step one. Next, trusted hardware shops and retailers list their own stock here — we run the storefront and payments, they dispatch straight to the customer. One cart for everything hardware.</p>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a href="partners.html" class="bg-white text-brand hover:bg-paper font-bold px-7 py-3.5 rounded-full transition-colors cursor-pointer">Become a founding seller</a>
+        <a href="partners.html#how" class="border-2 border-white/40 hover:border-white font-bold px-7 py-3.5 rounded-full transition-colors cursor-pointer">How it works</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-ink text-gray-300">
+  <div class="max-w-7xl mx-auto px-4 py-14 grid md:grid-cols-4 gap-10">
+    <div class="md:col-span-1">
+      <div class="flex items-center gap-2">
+        <svg class="w-8 h-8" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#D7261E" stroke-width="11" stroke-linejoin="miter"><path d="M50 6 L88.1 28 L67.3 60"/><path d="M88.1 28 L88.1 72 L50 70"/><path d="M88.1 72 L50 94 L32.7 60"/><path d="M50 94 L11.9 72 L32.7 40"/><path d="M11.9 72 L11.9 28 L50 30"/><path d="M11.9 28 L50 6 L67.3 40"/></g></svg>
+        <span class="font-logo font-extrabold text-2xl text-white lowercase leading-none">protono</span>
+      </div>
+      <p class="mt-4 text-sm text-gray-400">Kenyan-made automotive fluids and genuine Akinawa oils, delivered countrywide. Industrial Area, Nairobi.</p>
+    </div>
+    <nav aria-label="Shop">
+      <h3 class="font-bold text-white uppercase tracking-wide text-sm mb-4">Shop</h3>
+      <ul class="space-y-2.5 text-sm">
+        <li><a href="shop.html?cat=coolant" class="hover:text-white transition-colors">Coolant</a></li>
+        <li><a href="shop.html?cat=oil" class="hover:text-white transition-colors">Engine oil</a></li>
+        <li><a href="shop.html?cat=brake" class="hover:text-white transition-colors">Brake fluid</a></li>
+        <li><a href="shop.html" class="hover:text-white transition-colors">Wholesale / 20L trade</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Company">
+      <h3 class="font-bold text-white uppercase tracking-wide text-sm mb-4">Company</h3>
+      <ul class="space-y-2.5 text-sm">
+        <li><a href="partners.html" class="hover:text-white transition-colors">Sell on Protono</a></li>
+        <li><a href="partners.html" class="hover:text-white transition-colors">Trade accounts</a></li>
+        <li><a href="#" class="hover:text-white transition-colors">About Protono</a></li>
+        <li><a href="#" class="hover:text-white transition-colors">Contact us</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h3 class="font-bold text-white uppercase tracking-wide text-sm mb-4">Talk to us</h3>
+      <ul class="space-y-2.5 text-sm">
+        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>0700 000 000 (WhatsApp)</li>
+        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>orders@protono.co.ke</li>
+        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Industrial Area, Nairobi</li>
+      </ul>
+      <p class="mt-5 text-xs text-gray-500">M-Pesa Paybill (demo): 000000</p>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gray-500">
+      <p>&copy; 2026 Protono Kenya Ltd. Design mockup — not a live store.</p>
+      <p>Coolant &amp; brake fluid manufactured by Protono · Akinawa imported under sole distributorship</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Toast -->
+<div id="toast" class="toast fixed bottom-6 left-1/2 -translate-x-1/2 translate-y-20 opacity-0 bg-ink text-white px-6 py-3.5 rounded-full shadow-2xl flex items-center gap-2 z-[60]" role="status" aria-live="polite">
+  <svg class="w-5 h-5 text-coolgreen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+  <span id="toastMsg">Added to cart</span>
+</div>
+
+<script>
+function getCount(){ return parseInt(localStorage.getItem('protono_cart') || '2', 10); }
+function renderCount(){ const el = document.getElementById('cartCount'); if (el) el.textContent = getCount(); }
+let toastTimer;
+function addToCart(name){
+  localStorage.setItem('protono_cart', getCount() + 1);
+  renderCount();
+  const t = document.getElementById('toast');
+  document.getElementById('toastMsg').textContent = name + ' added to cart';
+  t.classList.remove('translate-y-20','opacity-0');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.add('translate-y-20','opacity-0'), 2200);
+}
+renderCount();
+</script>
+</body>
+</html>

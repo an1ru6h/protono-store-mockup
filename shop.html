@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop All — Protono Kenya</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;600;700&family=Baloo+2:wght@700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: { brand:'#D7261E', branddark:'#A91510', ink:'#15181D', coal:'#1E232B', paper:'#F6F5F2', accent:'#FFC907', coolgreen:'#2FB868', coolpink:'#E85C8E', coolblue:'#4D8FD1' },
+    fontFamily: { display:['"Bebas Neue"','sans-serif'], body:['"Source Sans 3"','sans-serif'], logo:['"Baloo 2"','sans-serif'] }
+  }}
+}
+</script>
+<style>
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration:.01ms !important; } }
+  .display-tight { letter-spacing:.02em; }
+  .toast { transition: transform .25s ease, opacity .25s ease; }
+</style>
+</head>
+<body class="font-body bg-paper text-ink antialiased">
+
+<div class="bg-ink text-white text-sm">
+  <div class="max-w-7xl mx-auto px-4 py-2 text-center">Free delivery in Nairobi on orders over <strong>KES 3,000</strong> &middot; Pay with <strong class="text-accent">M-PESA</strong></div>
+</div>
+
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-200">
+  <div class="max-w-7xl mx-auto px-4 flex items-center justify-between gap-4 h-16">
+    <a href="index.html" class="flex items-center gap-2 shrink-0" aria-label="Protono Kenya home">
+      <svg class="w-9 h-9" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#D7261E" stroke-width="11" stroke-linejoin="miter"><path d="M50 6 L88.1 28 L67.3 60"/><path d="M88.1 28 L88.1 72 L50 70"/><path d="M88.1 72 L50 94 L32.7 60"/><path d="M50 94 L11.9 72 L32.7 40"/><path d="M11.9 72 L11.9 28 L50 30"/><path d="M11.9 28 L50 6 L67.3 40"/></g></svg>
+      <span class="font-logo font-extrabold text-2xl text-brand lowercase leading-none">protono</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-7 text-[15px] font-semibold" aria-label="Main">
+      <a href="shop.html" class="text-brand">Shop All</a>
+      <a href="shop.html?cat=coolant" class="hover:text-brand transition-colors">Coolant</a>
+      <a href="shop.html?cat=oil" class="hover:text-brand transition-colors">Engine Oil</a>
+      <a href="shop.html?cat=brake" class="hover:text-brand transition-colors">Brake Fluid</a>
+      <a href="partners.html" class="hover:text-brand transition-colors">For Retailers</a>
+    </nav>
+    <a href="checkout.html" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full hover:bg-paper transition-colors cursor-pointer" aria-label="Cart">
+      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      <span id="cartCount" class="absolute -top-0.5 -right-0.5 bg-brand text-white text-[11px] font-bold w-5 h-5 rounded-full flex items-center justify-center">2</span>
+    </a>
+  </div>
+</header>
+
+<!-- Page head -->
+<div class="bg-white border-b border-gray-200">
+  <div class="max-w-7xl mx-auto px-4 py-8">
+    <nav class="text-sm text-gray-500 mb-2" aria-label="Breadcrumb"><a href="index.html" class="hover:text-brand">Home</a> / <span class="text-ink font-semibold">Shop all</span></nav>
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <h1 class="font-display display-tight text-6xl" id="pageTitle">All Products</h1>
+      <label class="flex items-center gap-2 text-sm font-semibold">
+        Sort by
+        <select class="bg-paper border border-gray-300 rounded-full px-4 py-2 text-sm font-semibold cursor-pointer focus:ring-2 focus:ring-brand/40 outline-none">
+          <option>Most popular</option><option>Price: low to high</option><option>Price: high to low</option><option>Newest</option>
+        </select>
+      </label>
+    </div>
+    <div class="mt-4 flex flex-wrap gap-2" id="catChips" role="tablist" aria-label="Category filter">
+      <button data-cat="all" class="chip bg-ink text-white font-bold text-sm px-5 py-2 rounded-full cursor-pointer transition-colors">All</button>
+      <button data-cat="coolant" class="chip bg-white border border-gray-300 hover:border-ink font-bold text-sm px-5 py-2 rounded-full cursor-pointer transition-colors">Coolant</button>
+      <button data-cat="oil" class="chip bg-white border border-gray-300 hover:border-ink font-bold text-sm px-5 py-2 rounded-full cursor-pointer transition-colors">Engine oil</button>
+      <button data-cat="brake" class="chip bg-white border border-gray-300 hover:border-ink font-bold text-sm px-5 py-2 rounded-full cursor-pointer transition-colors">Brake fluid</button>
+      <button data-cat="trade" class="chip bg-white border border-gray-300 hover:border-ink font-bold text-sm px-5 py-2 rounded-full cursor-pointer transition-colors">Wholesale 20L</button>
+    </div>
+  </div>
+</div>
+
+<main class="max-w-7xl mx-auto px-4 py-10">
+  <p class="text-sm text-gray-600 mb-6"><span id="resultCount">12</span> products</p>
+  <div id="grid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
+</main>
+
+<footer class="bg-ink text-gray-400 mt-10">
+  <div class="max-w-7xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm">
+    <div class="flex items-center gap-2">
+      <svg class="w-7 h-7" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#D7261E" stroke-width="11" stroke-linejoin="miter"><path d="M50 6 L88.1 28 L67.3 60"/><path d="M88.1 28 L88.1 72 L50 70"/><path d="M88.1 72 L50 94 L32.7 60"/><path d="M50 94 L11.9 72 L32.7 40"/><path d="M11.9 72 L11.9 28 L50 30"/><path d="M11.9 28 L50 6 L67.3 40"/></g></svg>
+      <span class="font-logo font-extrabold text-xl text-white lowercase">protono</span>
+    </div>
+    <p>&copy; 2026 Protono Kenya Ltd. Design mockup — not a live store.</p>
+    <a href="partners.html" class="text-accent hover:text-white transition-colors font-semibold">Sell on Protono →</a>
+  </div>
+</footer>
+
+<div id="toast" class="toast fixed bottom-6 left-1/2 -translate-x-1/2 translate-y-20 opacity-0 bg-ink text-white px-6 py-3.5 rounded-full shadow-2xl flex items-center gap-2 z-[60]" role="status" aria-live="polite">
+  <svg class="w-5 h-5 text-coolgreen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+  <span id="toastMsg">Added to cart</span>
+</div>
+
+<script>
+const PRODUCTS = [
+  { cat:'coolant', brand:'Protono', name:'Tropical Long Life Coolant — 1L', img:'img/coolant-tropical-1l-green.jpeg', alt:'Protono Tropical Long Life Coolant 1 litre green', note:'Ready to use · Green or Pink', price:450, badge:{txt:'BESTSELLER', cls:'bg-coolgreen text-white'}, href:'product.html' },
+  { cat:'coolant', brand:'Protono', name:'Tropical Long Life Coolant — 5L', img:'img/coolant-tropical-5l-green.jpeg', alt:'Protono Tropical Long Life Coolant 5 litre green', note:'Anti-corrosion · Anti-rust formula', price:1850, href:'product.html' },
+  { cat:'coolant', brand:'Protono', name:'Anti-Freeze Coolant 50/50 — 5L', img:'img/coolant-5050-pair-5l.jpeg', alt:'Protono Anti-Freeze Coolant 50/50 prediluted 5 litre green and red', note:'Prediluted · Phosphate free', price:2200, href:'product.html' },
+  { cat:'oil', brand:'Akinawa', name:'Akinawa 5W-30 Synthetic — 4L', img:'img/akinawa-5w30.jpeg', alt:'Akinawa 5W-30 fully synthetic motor oil 4 litre', note:'Toyota, Nissan, Honda, Mazda', price:3400, badge:{txt:'100% SYNTHETIC', cls:'bg-brand text-white'} },
+  { cat:'oil', brand:'Akinawa', name:'Akinawa 5W-30 Synthetic — 1L', img:'img/akinawa-5w30.jpeg', alt:'Akinawa 5W-30 fully synthetic motor oil 1 litre', note:'Top-up size · API SN/CF', price:950 },
+  { cat:'oil', brand:'Akinawa', name:'Akinawa 4T 20W-50 — 1L', img:'img/akinawa-4t-1l.jpeg', alt:'Akinawa 4T four-stroke motorcycle oil 1 litre', note:'Boda boda · Honda, Bajaj, TVS', price:650, badge:{txt:'BODA BODA', cls:'bg-accent text-ink'} },
+  { cat:'brake', brand:'Protono', name:'DOT 4 Brake &amp; Clutch Fluid — 200ml', img:'img/brake-dot4-pair-cream.jpeg', alt:'Protono DOT 4 brake fluid 200ml', note:'Heavy-duty synthetic', price:280 },
+  { cat:'brake', brand:'Protono', name:'DOT 4 Brake &amp; Clutch Fluid — 500ml', img:'img/brake-dot4-200-500.jpeg', alt:'Protono DOT 4 brake fluid 500ml', note:'High boiling point · ABS safe', price:550, badge:{txt:'BESTSELLER', cls:'bg-coolgreen text-white'} },
+  { cat:'brake', brand:'Protono', name:'DOT 4 Brake Fluid — 5L (garage)', img:'img/brake-dot4-lifestyle.jpeg', alt:'Protono DOT 4 brake fluid 5 litre jug', note:'Workshop size', price:4200, badge:{txt:'TRADE', cls:'bg-ink text-accent'} },
+  { cat:'trade', brand:'Protono', name:'Anti-Freeze Coolant 50/50 — 20L', img:'img/coolant-5050-20l-jerricans.jpeg', alt:'Protono Anti-Freeze Coolant 50/50 in 20 litre jerricans', note:'Trade jerrican · Green or Pink', price:7900, badge:{txt:'TRADE', cls:'bg-ink text-accent'} },
+  { cat:'trade', brand:'Protono', name:'Tropical Coolant — 20L', img:'img/coolant-family-2.jpeg', alt:'Protono Tropical Coolant 20 litre', note:'Trade jerrican · Long life', price:6500, badge:{txt:'TRADE', cls:'bg-ink text-accent'} },
+  { cat:'trade', brand:'Akinawa', name:'Akinawa display rack + starter stock', img:'img/akinawa-rack.jpeg', alt:'Akinawa branded display rack with starter stock', note:'For partner shops · POA', price:null, badge:{txt:'PARTNERS', cls:'bg-brand text-white'}, href:'partners.html' }
+];
+
+const fmt = n => 'KES ' + n.toLocaleString('en-KE');
+function card(p){
+  const badge = p.badge ? `<span class="absolute top-3 left-3 z-10 ${p.badge.cls} text-xs font-bold px-2.5 py-1 rounded-full">${p.badge.txt}</span>` : '';
+  const href = p.href || 'product.html';
+  const priceHtml = p.price ? `<p class="font-display text-3xl">${fmt(p.price)}</p>` : `<p class="font-display text-2xl text-gray-500">Enquire</p>`;
+  const btn = p.price
+    ? `<button onclick="addToCart('${p.name.replace(/&amp;/g,'&').replace(/'/g,"\\'")}')" class="bg-ink hover:bg-brand text-white text-sm font-bold px-4 py-2.5 rounded-full transition-colors cursor-pointer">Add to cart</button>`
+    : `<a href="partners.html" class="bg-accent hover:bg-yellow-400 text-ink text-sm font-bold px-4 py-2.5 rounded-full transition-colors cursor-pointer">Contact us</a>`;
+  return `<article class="group bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-lg hover:border-gray-300 transition-all flex flex-col">
+    <a href="${href}" class="block relative cursor-pointer">${badge}
+      <div class="aspect-square bg-white p-5"><img src="${p.img}" alt="${p.alt}" loading="lazy" class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300"></div>
+    </a>
+    <div class="p-5 flex flex-col grow border-t border-gray-100">
+      <p class="text-xs font-bold text-gray-500 uppercase tracking-wide">${p.brand} · ${ {coolant:'Coolant', oil:'Engine oil', brake:'Brake fluid', trade:'Wholesale'}[p.cat] }</p>
+      <h3 class="font-bold text-lg leading-snug mt-1"><a href="${href}" class="hover:text-brand transition-colors cursor-pointer">${p.name}</a></h3>
+      <p class="text-sm text-gray-600 mt-1">${p.note}</p>
+      <div class="mt-auto pt-4 flex items-center justify-between">${priceHtml}${btn}</div>
+    </div>
+  </article>`;
+}
+
+const grid = document.getElementById('grid');
+const chips = document.querySelectorAll('.chip');
+const titles = { all:'All Products', coolant:'Coolant', oil:'Engine Oil', brake:'Brake Fluid', trade:'Wholesale 20L' };
+function render(cat){
+  const items = cat === 'all' ? PRODUCTS : PRODUCTS.filter(p => p.cat === cat);
+  grid.innerHTML = items.map(card).join('');
+  document.getElementById('resultCount').textContent = items.length;
+  document.getElementById('pageTitle').textContent = titles[cat];
+  chips.forEach(c => {
+    const active = c.dataset.cat === cat;
+    c.classList.toggle('bg-ink', active); c.classList.toggle('text-white', active);
+    c.classList.toggle('bg-white', !active); c.classList.toggle('border', !active); c.classList.toggle('border-gray-300', !active);
+  });
+}
+chips.forEach(c => c.addEventListener('click', () => render(c.dataset.cat)));
+render(new URLSearchParams(location.search).get('cat') || 'all');
+
+function getCount(){ return parseInt(localStorage.getItem('protono_cart') || '2', 10); }
+function renderCount(){ document.getElementById('cartCount').textContent = getCount(); }
+let toastTimer;
+function addToCart(name){
+  localStorage.setItem('protono_cart', getCount() + 1);
+  renderCount();
+  const t = document.getElementById('toast');
+  document.getElementById('toastMsg').textContent = name + ' added to cart';
+  t.classList.remove('translate-y-20','opacity-0');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.add('translate-y-20','opacity-0'), 2200);
+}
+renderCount();
+</script>
+</body>
+</html>
